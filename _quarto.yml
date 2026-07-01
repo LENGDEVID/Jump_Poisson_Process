@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - Source_Code/compound_poisson_motor.ipynb
+    - Presentation/index.qmd
+    - Project_Report/index.qmd
+  resources:
+    - "/Project_Report/main.pdf"
+    - "/Presentation/slides.pdf"
+
+website:
+  title: "Compound Poisson Motor Insurance"
+  description: "Modelling aggregate motor insurance claims with the compound Poisson process on the French freMTPL2 portfolio"
+  favicon: favicon.png
+
+  navbar:
+    background: primary
+    search: true
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Analysis"
+        href: Source_Code/compound_poisson_motor.ipynb
+      - text: "Presentation"
+        href: Presentation/index.qmd
+      - text: "Report"
+        href: Project_Report/index.qmd
+    right:
+      - icon: github
+        href: https://github.com/LENGDEVID/Jump_Poisson_Process
+        aria-label: GitHub Repository
+
+  page-footer:
+    left: "© 2026 HEM Bellyday, DUK Pagnarith, LENG Devid"
+    right: "Supervisor: Lecturer Chheang Vinha"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    code-fold: true
+    code-tools: true
+    smooth-scroll: true
+    link-external-newwindow: true
+
+execute:
+  enabled: false

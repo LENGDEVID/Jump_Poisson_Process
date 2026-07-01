@@ -1,0 +1,90 @@
+---
+title: "Modelling Aggregate Motor Insurance Claims"
+subtitle: "A Compound Poisson Process on the French freMTPL2 Portfolio"
+---
+
+## Welcome
+
+This project models an insurer's **total yearly claims** using the **compound Poisson process** — the natural framework when the *number* of claims is random and each claim has a random *size*. The model is estimated and validated on the real **French Motor Third-Party Liability (freMTPL2)** portfolio.
+
+::: {.callout-note icon=false}
+## Project Overview
+An insurer faces two sources of randomness: **how many** claims occur (a Poisson count) and **how large** each claim is (a severity distribution). Their combination — the compound Poisson sum $S = \sum_{i=1}^{N} X_i$ — describes aggregate claims. We estimate claim frequency and severity from data, simulate the aggregate loss distribution, and use it to price premiums, measure tail risk, and assess ruin probability.
+:::
+
+## Project Components
+
+::: {.grid}
+
+::: {.g-col-4}
+### 📊 [Presentation Slides](Presentation/index.qmd)
+
+Beamer presentation *"Modelling Aggregate Motor Insurance Claims"* covering:
+
+- The **compound Poisson** model and its assumptions
+- **Frequency** and **severity** estimation from data
+- **Simulation** of the aggregate claims distribution
+- **Applications**: premiums, tail risk, ruin probability
+
+[View Presentation →](Presentation/index.qmd){.btn .btn-primary}
+:::
+
+::: {.g-col-4}
+### 💻 [Full Analysis](Source_Code/compound_poisson_motor.ipynb)
+
+Complete, reproducible notebook including:
+
+- **EDA** on the freMTPL2 frequency and severity data
+- **Model fitting**: Poisson frequency, severity distributions
+- **Monte Carlo** simulation of aggregate claims
+- **Applications**: premium pricing, VaR/TVaR, ruin probability
+
+[View Analysis →](Source_Code/compound_poisson_motor.ipynb){.btn .btn-primary}
+:::
+
+::: {.g-col-4}
+### 📄 [Project Report](Project_Report/index.qmd)
+
+The full written report:
+
+- **Introduction** and background of the model
+- **Mathematical framework** of the compound Poisson process
+- **Numerical simulation** and estimation
+- **Application** to real data and **conclusions**
+
+[View Report →](Project_Report/index.qmd){.btn .btn-primary}
+:::
+
+:::
+
+## What This Project Covers
+
+- ✓ **Compound Poisson model** — aggregate claims $S = \sum_{i=1}^{N} X_i$
+- ✓ **Frequency modelling** — Poisson (and overdispersion) for claim counts
+- ✓ **Severity modelling** — fitting the distribution of individual claim sizes
+- ✓ **Monte Carlo simulation** — building the aggregate loss distribution
+- ✓ **Actuarial applications** — premium pricing, VaR / TVaR, reinsurance, ruin probability
+- ✓ **Real data** — the French Motor (freMTPL2) portfolio
+
+## About This Project
+
+### Team Members
+- **HEM Bellyday**
+- **DUK Pagnarith**
+- **LENG Devid**
+
+### Supervisor
+**Lecturer Chheang Vinha**
+
+### Academic Context
+Developed for the **Stochastic Process** course, Department of Applied Mathematics and Statistics (AMS — Financial Engineering), Institute of Technology of Cambodia, AY 2025–2026.
+
+---
+
+::: {.callout-tip}
+## Getting Started
+- For a quick overview, start with the [**Presentation**](Presentation/index.qmd)
+- For full technical detail and code, read the [**Analysis**](Source_Code/compound_poisson_motor.ipynb)
+- For the written treatment, see the [**Report**](Project_Report/index.qmd)
+- All code is available on [**GitHub**](https://github.com/LENGDEVID/Jump_Poisson_Process)
+:::

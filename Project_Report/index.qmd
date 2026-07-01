@@ -1,0 +1,26 @@
+---
+title: "Project Report"
+subtitle: "Modelling Aggregate Motor Insurance Claims with the Compound Poisson Process"
+---
+
+## View Report
+
+<iframe src="main.pdf" class="doc-frame" title="Compound Poisson motor insurance project report"></iframe>
+
+---
+
+## Download
+
+[📥 Download PDF](main.pdf){.btn .btn-primary}
+
+---
+
+## Report Contents
+
+The full written report covers:
+
+- **Introduction** — background and motivation for the model
+- **Model** — the compound Poisson process and its mathematical framework
+- **Numerical simulation** — estimating frequency and severity; simulating aggregate claims
+- **Application** — pricing, tail-risk measures, and ruin probability on real data
+- **Comparison & conclusion** — why the model works and where it can be improved

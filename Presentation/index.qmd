@@ -1,0 +1,26 @@
+---
+title: "Presentation Slides"
+subtitle: "Modelling Aggregate Motor Insurance Claims"
+---
+
+## View Presentation
+
+<iframe src="slides.pdf" class="doc-frame" title="Compound Poisson motor insurance presentation slides"></iframe>
+
+---
+
+## Download
+
+[📥 Download PDF](slides.pdf){.btn .btn-primary}
+
+---
+
+## Presentation Overview
+
+The slide deck walks through:
+
+- **Motivation** — modelling an insurer's total yearly claims
+- **The compound Poisson model** — combining claim frequency and severity
+- **Estimation** — fitting frequency and severity from the freMTPL2 data
+- **Simulation** — building the aggregate loss distribution
+- **Applications** — premium pricing, tail risk, and ruin probability

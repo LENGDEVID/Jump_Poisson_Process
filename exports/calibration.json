@@ -1,0 +1,15 @@
+{
+  "lambda_hat": 0.10070308464047067,
+  "lambda_sev": 0.07430694897062484,
+  "total_exposure": 358499.4454627787,
+  "n_policies": 678013,
+  "total_claims": 36102,
+  "E_X": 2278.5363819963213,
+  "E_X2": 863501919.41657,
+  "SD_X": 29297.48133615808,
+  "n_claims": 26639,
+  "mismatch_rate": 0.013446644828344,
+  "n_exposure_gt1": 1224,
+  "severity_model": "spliced_lognorm_gpd",
+  "seed": 42
+}
